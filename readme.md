@@ -453,7 +453,7 @@ Isaac Sim 是 NVIDIA 推出的高保真机器人仿真平台，适合做高质�
 ## 六、参考文献 🔗
 
 - https://github.com/TianxingChen/Embodied-AI-Guide
-- 机器人工程师本科学习计划（试读版）
+- https://lain-database.feishu.cn/wiki/PgYswrFOZixDJEkilrPcSJ1cnRD?from=from_copylink
 - https://tairanhe.com/podcast_en
 - https://app.podwise.ai/dashboard/podcasts/189
 - https://www.douyin.com/user/MS4wLjABAAAAZPstUu9iFMwBuEBSFKApjQNapsOALhNY3F4vOsocv-BTRZOlVALEDt-idVlRoX_H
